@@ -34,7 +34,7 @@ Once your Terraform workspace has been initialized you are ready to begin planni
 
 You must run terraform init to initialize a new Terraform working directory, and after changing provider, module or backend configuration. You do not need to run terraform init before each command and it always safe to run multiple times.
 
-Let's add anew provider for use within our `terraform.tf` file. Let's add the `Azure` provider:
+Let's add a new provider for use within our `terraform.tf` file. Let's add the `Azure` provider:
 
 `terraform.tf`
 
